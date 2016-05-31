@@ -1,0 +1,1 @@
+# Installation of Restaruant Management App
