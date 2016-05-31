@@ -4,5 +4,7 @@ To install this WebApp you need to have a Web Server running with:
 * **MySQL 5.6 or greater**
 * **Write permissions in the directory**
 
-# 2. Download the latest version of the WebApp from the Git Repository
-By clicking [here](https://github.com/RifatSabina1/RestaurantManagementSRC1.git) you can clone our repository or download the ZIP directly to your hard disk.
+# 2. Download the WebApp
+To install it, yoo have to dowload the ZIP or clone the repository from [here](https://github.com/RifatSabina1/RestaurantManagementSRC1.git).
+
+# 3. Setting the Database
