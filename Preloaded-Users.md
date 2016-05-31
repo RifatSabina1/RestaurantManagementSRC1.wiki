@@ -19,8 +19,17 @@ There are 5 Chefs
 # WAITERS
 There are 5 Waiters 
 
-* waiter1 _123456_
-* waiter2 _123456_
-* waiter3 _123456_
-* waiter4 _123456_
-* waiter5 _123456_
+* camarero1 _123456_
+* camarero2 _123456_
+* camarero3 _123456_
+* camarero4 _123456_
+* camarero5 _123456_
+
+# USERS 
+There are 5 users preloaded, but if you don't want to have the users, you can drop the rows and sign up with new customers. 
+
+* cliente1 _123456_
+* cliente2 _123456_
+* cliente3 _123456_
+* cliente4 _123456_
+* cliente5 _123456_
