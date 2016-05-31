@@ -10,4 +10,12 @@ To install it, yoo have to dowload the ZIP or clone the repository from [here](h
 # 3. Setting the Database
 You need a database created in the MySQL. You can use phpMyAdmin to manage your databases an create a new one to store all the information of the APP. We provide an SQL with the APP with a preloaded Database. 
 
-Once the database is created, then you need to configure the APP connection to it. To do this, you only have to change 4 lines of code in the file **'DBConnect.php'** located at the directory of the APP **'php/model/persist/DBConnect.php'**
+Once the database is created, then you need to configure the APP connection to it. To do this, you only have to change 4 lines of code in the file **'DBConnect.php'** located at the directory of the APP **'php/model/persist/DBConnect.php'**:
+
+ `private function setConnection() {
+
+        $this->server = '**server of the database (normally localhost)**';
+        $this->dataBase = '**name of the database**';
+        $this->user = '**user of the database**';
+        $this->password = '**password of the user**';
+    }`
